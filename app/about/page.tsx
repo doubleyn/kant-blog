@@ -3,7 +3,7 @@ import Image from "next/image";
 export default function About() {
   return (
     <>
-      <p>블로그 소개</p>
+      <h1>블로그 소개</h1>
 
       {/* 
       - eager: 바로 로딩

@@ -2,7 +2,7 @@
  * /posts/2 => params id = 2
  */
 
-import DeletePostForm from "@/components/DeletePostForm";
+import DeletePostForm from "@/components/posts/DeletePostForm";
 import LikeButton from "@/components/LikeButton";
 import { getPost } from "@/lib/posts";
 import Link from "next/link";
@@ -27,7 +27,12 @@ export default async function PostPage({ params }: PageProps<"/posts/[id]">) {
 
       <div className="flex gap-3">
         <LikeButton />
-        <Link href={`/posts/${id}/edit`}>수정</Link>
+        <Link
+          href={`/posts/${id}/edit`}
+          className="text-blue-600 hover:underline"
+        >
+          수정
+        </Link>
         <DeletePostForm id={post.id} />
       </div>
     </div>

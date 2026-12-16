@@ -13,7 +13,7 @@ export default function PostForm({ action, post }: PostFormProps) {
   const [state, formAction, isPending] = useActionState(action, "");
 
   return (
-    <form action={formAction} className="post-form">
+    <form action={formAction} className="kant-form">
       {/* 숨겨진 태그 id */}
       {post && <input type="hidden" name="id" value={post.id} />}
 

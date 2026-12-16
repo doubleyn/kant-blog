@@ -5,26 +5,30 @@
 @layer base {
   body {
     @apply bg-amber-50 m-4 text-[1rem];
+
+    h1 {
+      @apply my-4 text-2xl font-medium;
+    }
   }
 }
 
 @layer components {
-  .post-form {
+  .kant-form {
     @apply flex flex-col gap-3 max-w-md;
   }
-  .post-form label {
+  .kant-form label {
     @apply flex flex-col gap-1;
   }
-  .post-form input,
-  .post-form textarea,
-  .post-form button {
+  .kant-form input,
+  .kant-form textarea,
+  .kant-form button {
     @apply border border-gray-400 rounded px-2 py-1;
   }
-  .post-form input,
-  .post-form textarea {
+  .kant-form input,
+  .kant-form textarea {
     @apply w-full;
   }
-  .post-form button {
+  .kant-form button {
     @apply self-start;
   }
 }

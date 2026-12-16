@@ -9,10 +9,14 @@ export default function DeletePostForm({ id }: { id: number }) {
   const [state, formAction, isPending] = useActionState(deletePost, "");
 
   return (
-    <form action={formAction}>
+    <form action={formAction} className="inline-block">
       {/* 삭제 대상 글번호 서버로 전달 */}
       <input type="hidden" name="id" value={id} />
-      <button type="submit" disabled={isPending}>
+      <button
+        type="submit"
+        disabled={isPending}
+        className="text-red-600 hover:underline cursor-pointer"
+      >
         {isPending ? "삭제 중 ..." : "삭제"}
       </button>
 

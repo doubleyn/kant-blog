@@ -69,7 +69,7 @@ export async function updatePost(
 
   revalidatePath("/posts");
   revalidatePath(`/posts/${id}`);
-  redirect(`/posts/${id}`);
+  redirect(`/posts}`);
 }
 
 export async function deletePost(

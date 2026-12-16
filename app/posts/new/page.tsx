@@ -1,5 +1,5 @@
 import { createPost } from "@/app/posts/action";
-import PostForm from "@/components/PostForm";
+import PostForm from "@/components/posts/PostForm";
 
 export default function NewPostPage() {
   return (

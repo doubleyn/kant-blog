@@ -1,5 +1,5 @@
 import { updatePost } from "@/app/posts/action";
-import PostForm from "@/components/PostForm";
+import PostForm from "@/components/posts/PostForm";
 import { getPost } from "@/lib/posts";
 import { notFound } from "next/navigation";
 
